@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campamento Mestizo | Mundo Percy Jackson</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="hero">
+    <div class="hero-content">
+      <span class="subtitle">Colina Mestiza • Long Island</span>
+      <h1>Campamento Mestizo</h1>
+      <p>El único refugio seguro para semidioses. Descubre tu linaje olímpico y explora las cabañas de los dioses.</p>
+      <a href="#oraculo" class="btn-principal">Descubrir mi Padre/Madre Divino</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Sección de Cabañas -->
+    <section id="cabanas" class="seccion">
+      <h2>Cabañas Principales del Olimpo</h2>
+      <p class="descripcion-seccion">Cada cabaña refleja el poder y la personalidad de su dios patrón.</p>
+      
+      <div class="grid-cabanas" id="contenedor-cabanas">
+        <article class="card-cabana" data-dios="zeus">
+          <div class="icono">⚡</div>
+          <h3>Cabaña 1: Zeus</h3>
+          <p>Señor de los cielos y rey del Olimpo. Sus hijos dominan los rayos, los vientos y tienen un liderazgo natural.</p>
+        </article>
+
+        <article class="card-cabana" data-dios="poseidon">
+          <div class="icono">🔱</div>
+          <h3>Cabaña 3: Poseidón</h3>
+          <p>Dios de los mares y las tormentas. Sus hijos controlan el agua, se curan en el océano y hablan con caballos.</p>
+        </article>
+
+        <article class="card-cabana" data-dios="atenea">
+          <div class="icono">🦉</div>
+          <h3>Cabaña 6: Atenea</h3>
+          <p>Diosa de la sabiduría y la estrategia. Sus hijos son brillantes arquitectos, estrategas y amantes de los libros.</p>
+        </article>
+
+        <article class="card-cabana" data-dios="apolo">
+          <div class="icono">☀️</div>
+          <h3>Cabaña 7: Apolo</h3>
+          <p>Dios del sol, la música, la poesía y la arquería. Sus hijos destacan como sanadores, músicos y arqueros certeros.</p>
+        </article>
+
+        <article class="card-cabana" data-dios="ares">
+          <div class="icono">⚔️</div>
+          <h3>Cabaña 5: Ares</h3>
+          <p>Dios de la guerra. Sus hijos son guerreros feroces, expertos en todo tipo de armas y combates cuerpo a cuerpo.</p>
+        </article>
+
+        <article class="card-cabana" data-dios="hades">
+          <div class="icono">💀</div>
+          <h3>Cabaña 13: Hades</h3>
+          <p>Señor del Inframundo y de las riquezas subterráneas. Sus hijos controlan las sombras, invocan muertos y sienten los metales preciosos.</p>
+        </article>
+
+        <article class="card-cabana" data-dios="afrodita">
+          <div class="icono">🕊️</div>
+          <h3>Cabaña 10: Afrodita</h3>
+          <p>Diosa del amor y la belleza. Sus hijos tienen un carisma, dominio de la embrujahabla y una gran intuición emocional.</p>
+        </article>
+
+        <article class="card-cabana" data-dios="dionisio">
+          <div class="icono">🍇</div>
+          <h3>Cabaña 12: Dionisio</h3>
+          <p>Dios de la vida, las fiestas y el teatro (y director del campamento). Sus hijos manipulan vides, plantas y las emociones humanas.</p>
+        </article>
+
+        <article class="card-cabana" data-dios="hermes">
+          <div class="icono">👟</div>
+          <h3>Cabaña 11: Hermes</h3>
+          <p>Dios de los viajeros y los ladrones. Acoge tanto a sus propios hijos como a los mestizos aún no reclamados.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Sección Interactiva: El Oráculo -->
+    <section id="oraculo" class="seccion panel-oraculo">
+      <h2>🔮 El Oráculo de Delfos: ¿Quién te reclama?</h2>
+      <p>Responde estas tres preguntas para que aparezca el símbolo holográfico en la pantalla.</p>
+
+      <form id="form-test">
+        <div class="pregunta">
+          <label for="p1">1. ¿Dónde te sientes con más energía?</label>
+          <select id="p1" required>
+            <option value="">Selecciona una opción...</option>
+            <option value="poseidon">Cerca del mar, la lluvia o nadando</option>
+            <option value="atenea">En una biblioteca o resolviendo acertijos</option>
+            <option value="apolo">Al aire libre bajo el sol o escuchando música</option>
+            <option value="ares">Entrenando, compitiendo o en plena acción</option>
+            <option value="hades">En lugares tranquilos, oscuros o explorando cuevas</option>
+            <option value="afrodita">Rodeado/a de amigos, arte, moda o conversaciones profundas</option>
+            <option value="dionisio">En el anfiteatro, rodeado de naturaleza o en una celebración</option>
+          </select>
+        </div>
+
+        <div class="pregunta">
+          <label for="p2">2. ¿Cuál sería tu arma ideal en Capturar la Bandera?</label>
+          <select id="p2" required>
+            <option value="">Selecciona una opción...</option>
+            <option value="poseidon">Una espada de bronce celestial equilibrada (como Anaklusmos)</option>
+            <option value="atenea">Un escudo táctico y un plan infalible</option>
+            <option value="apolo">Un arco y carcaj con flechas doradas</option>
+            <option value="ares">Una lanza o mandoble pesado de combate</option>
+            <option value="hades">Una espada de hierro estigio que absorbe la esencia de los monstruos</option>
+            <option value="afrodita">Una daga ceremonial (como Katoptris) y el poder de persuadir al rival</option>
+            <option value="dionisio">Una vara mágica capáz de invocar enredaderas para atrapar rivales</option>
+          </select>
+        </div>
+
+        <div class="pregunta">
+          <label for="p3">3. ¿Cuál es tu mayor virtud en una misión?</label>
+          <select id="p3" required>
+            <option value="">Selecciona una opción...</option>
+            <option value="poseidon">La lealtad inquebrantable hacia mis amigos</option>
+            <option value="atenea">La inteligencia y mantener la cabeza fría</option>
+            <option value="apolo">El optimismo y saber curar al equipo</option>
+            <option value="ares">La valentía sin miedo al peligro</option>
+            <option value="hades">La determinación y no rendirse incluso en los momentos más oscuros</option>
+            <option value="afrodita">La empatía, el carisma y saber convencer a cualquiera con palabras</option>
+            <option value="dionisio">La creatividad, el ingenio teatral y saber levantar el ánimo</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn-principal">Consultar al Oráculo</button>
+      </form>
+
+      <!-- Resultado dinámico -->
+      <div id="resultado-reclamo" class="resultado oculto">
+        <div id="simbolo-dios" class="simbolo-animado"></div>
+        <h3 id="titulo-dios"></h3>
+        <p id="descripcion-dios"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Creado en el Campamento Mestizo • "¡Cuidado con los monstruos!"</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

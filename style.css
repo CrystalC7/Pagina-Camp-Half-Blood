@@ -1,0 +1,222 @@
+:root {
+  --fondo-oscuro: #0b132b;
+  --fondo-tarjeta: #1c2541;
+  --dorado: #f4a261;
+  --dorado-brillante: #ffd166;
+  --naranja-campamento: #e76f51;
+  --texto-claro: #f8f9fa;
+  --texto-suave: #cbd5e1;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--fondo-oscuro);
+  color: var(--texto-claro);
+  line-height: 1.6;
+}
+
+/* Encabezado Hero */
+.hero {
+  background: linear-gradient(rgba(11, 19, 43, 0.78), rgba(11, 19, 43, 0.92)),
+              radial-gradient(circle at top, #1d4ed8 0%, #0b132b 70%);
+  text-align: center;
+  padding: 5rem 1.5rem;
+  border-bottom: 2px solid var(--dorado);
+}
+
+.subtitle {
+  display: inline-block;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 0.85rem;
+  color: var(--dorado-brillante);
+  margin-bottom: 0.75rem;
+}
+
+.hero h1 {
+  font-size: clamp(2.2rem, 5vw, 3.8rem);
+  color: var(--naranja-campamento);
+  text-shadow: 0 4px 15px rgba(231, 111, 81, 0.35);
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  max-width: 620px;
+  margin: 0 auto 2rem;
+  color: var(--texto-suave);
+  font-size: 1.1rem;
+}
+
+.btn-principal {
+  display: inline-block;
+  background: linear-gradient(135deg, var(--naranja-campamento), var(--dorado));
+  color: #0b132b;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 0.85rem 1.8rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-principal:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(244, 162, 97, 0.4);
+}
+
+/* Contenedor principal */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
+
+.seccion {
+  margin-bottom: 4rem;
+}
+
+.seccion h2 {
+  text-align: center;
+  font-size: 2rem;
+  color: var(--dorado-brillante);
+  margin-bottom: 0.5rem;
+}
+
+.descripcion-seccion {
+  text-align: center;
+  color: var(--texto-suave);
+  margin-bottom: 2.5rem;
+}
+
+/* Grid de Cabañas */
+.grid-cabanas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.card-cabana {
+  background-color: var(--fondo-tarjeta);
+  border: 1px solid rgba(255, 209, 102, 0.2);
+  border-radius: 12px;
+  padding: 1.8rem;
+  text-align: center;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-cabana:hover {
+  transform: translateY(-6px);
+  border-color: var(--dorado-brillante);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+.card-cabana .icono {
+  font-size: 2.8rem;
+  margin-bottom: 0.8rem;
+}
+
+.card-cabana h3 {
+  color: var(--dorado);
+  margin-bottom: 0.6rem;
+}
+
+.card-cabana p {
+  color: var(--texto-suave);
+  font-size: 0.95rem;
+}
+
+/* Panel del Oráculo */
+.panel-oraculo {
+  background-color: var(--fondo-tarjeta);
+  border: 1px solid var(--dorado);
+  border-radius: 16px;
+  padding: 2.5rem 2rem;
+  max-width: 720px;
+  margin: 0 auto 3rem;
+}
+
+.panel-oraculo > p {
+  text-align: center;
+  color: var(--texto-suave);
+  margin-bottom: 2rem;
+}
+
+.pregunta {
+  margin-bottom: 1.3rem;
+}
+
+.pregunta label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: var(--dorado-brillante);
+}
+
+.pregunta select {
+  width: 100%;
+  padding: 0.75rem;
+  border-radius: 8px;
+  border: 1px solid #3a506b;
+  background-color: var(--fondo-oscuro);
+  color: var(--texto-claro);
+  font-size: 1rem;
+}
+
+#form-test button {
+  width: 100%;
+  margin-top: 0.8rem;
+}
+
+/* Resultado del reclamo */
+.resultado {
+  margin-top: 2rem;
+  padding: 1.8rem;
+  border-radius: 12px;
+  background: rgba(11, 19, 43, 0.85);
+  border: 1px solid var(--dorado-brillante);
+  text-align: center;
+  animation: aparecer 0.5s ease forwards;
+}
+
+.oculto {
+  display: none;
+}
+
+.simbolo-animado {
+  font-size: 3.5rem;
+  margin-bottom: 0.5rem;
+  filter: drop-shadow(0 0 12px var(--dorado-brillante));
+}
+
+.resultado h3 {
+  color: var(--naranja-campamento);
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+footer {
+  text-align: center;
+  padding: 1.8rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  color: var(--texto-suave);
+  font-size: 0.9rem;
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
